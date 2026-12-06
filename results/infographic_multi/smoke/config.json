@@ -1,0 +1,22 @@
+{
+  "bench": "infographic_multi",
+  "model_id": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "run_name": "smoke",
+  "min_pixels": 200704,
+  "max_pixels": 1003520,
+  "dtype": "auto",
+  "attn": "sdpa",
+  "limit": 20,
+  "results_dir": "/home/gen-ai-lab/viloop/results",
+  "system": "Answer the following question based solely on the image content concisely with a single term.",
+  "template": "Question: {q_strip}",
+  "max_new_tokens": 80,
+  "env": {
+    "python": "3.12.16",
+    "torch": "2.11.0+cu128",
+    "transformers": "5.22.1",
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 5080"
+  },
+  "peak_gpu_mem_gb_last_session": 7.956
+}

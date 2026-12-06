@@ -1,0 +1,26 @@
+sel_base exit 0
+sel_damp_s9_l4_k2 exit 0
+sel_damp_s8_l4_k2 exit 0
+sel_damp_s4_l4_k2 exit 0
+sel_damp_s6_l4_k2 exit 0
+sel_damp_s2_l4_k2 exit 0
+sel_damp_s10_l4_k2 exit 0
+sel_damp_s12_l4_k2 exit 0
+sel_damp_s11_l4_k2 exit 0
+sel_damp_s16_l4_k2 exit 0
+sel_damp_s14_l4_k2 exit 0
+sel_damp_s13_l4_k2 exit 0
+sel_damp_s18_l4_k2 exit 0
+sel_naive_s10_l4_k2 exit 0
+sel_naive_s0_l24_k2 exit 0
+sel_damp_s0_l24_k2 exit 0
+STAGE1_END
+sel_last_s6_l4_k2 exit 0
+con_base exit 0
+sel_damp_s6_l4_k3 exit 0
+sel_damp_s2_l4_k3 exit 0
+con_damp_s2_l4_k2 exit 0
+con_damp_s6_l4_k2 exit 0
+con_damp_s10_l4_k2 exit 0
+con_naive_s10_l4_k2 exit 0
+STAGE2_END

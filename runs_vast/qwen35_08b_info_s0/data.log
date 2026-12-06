@@ -1,0 +1,5 @@
+12521 train QA on 1788 images; 651 test images
+dropped 0 train images identical to a test image
+single_train: 11261 QA, 1609 images
+single_val: 1260 QA, 179 images
+EXIT 0

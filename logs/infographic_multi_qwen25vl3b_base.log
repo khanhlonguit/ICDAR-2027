@@ -1,0 +1,37 @@
+infographic_multi: 636 samples, 0 done, 636 to run -> /home/gen-ai-lab/viloop/results/infographic_multi/qwen25vl3b_base
+[50/636] last latency 0.71s
+[100/636] last latency 0.50s
+[150/636] last latency 0.47s
+[200/636] last latency 0.58s
+[250/636] last latency 0.75s
+[300/636] last latency 0.70s
+[350/636] last latency 0.69s
+[400/636] last latency 0.78s
+[450/636] last latency 0.83s
+[500/636] last latency 0.71s
+[550/636] last latency 0.65s
+[600/636] last latency 0.48s
+[636/636] last latency 0.70s
+{
+ "n": 636,
+ "anls": 42.53771727729635,
+ "anls_ci95": [
+  39.38225584034069,
+  45.2944900600169
+ ],
+ "by_category": {
+  "Cross-Image Synthesis": {
+   "n": 131,
+   "anls": 28.672943071760383
+  },
+  "Multi-Image Spans": {
+   "n": 321,
+   "anls": 56.28221126651049
+  },
+  "Non-Span": {
+   "n": 184,
+   "anls": 28.43066755114137
+  }
+ },
+ "primary_metric": "anls"
+}

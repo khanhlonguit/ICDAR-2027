@@ -1,0 +1,6 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+openvivqa: uitnlp/OpenViVQA-dataset -> /home/gen-ai-lab/viloop/data/openvivqa
+  unzipping dev-images.zip
+infographic: VLAI-AIVN/ViInfographicVQA -> /home/gen-ai-lab/viloop/data/infographic
+vitextvqa: xuandin/ViTextVQA -> /home/gen-ai-lab/viloop/data/vitextvqa
+  unzipping images.zip

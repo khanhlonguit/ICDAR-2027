@@ -1,0 +1,11 @@
+{
+  "n": 14035,
+  "note": "answers hidden; score on CodaLab",
+  "efficiency": {
+    "mean_latency_s": 0.1720953473459209,
+    "mean_input_tokens": 692.9229782686142,
+    "mean_image_tokens": 648.7955112219452,
+    "mean_output_tokens": 6.000213751335946,
+    "pct_hit_max_tokens": 0.5272532953330958
+  }
+}

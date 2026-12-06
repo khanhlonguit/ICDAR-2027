@@ -1,0 +1,22 @@
+{
+  "n": 20,
+  "anls": 60.42146764881596,
+  "anls_ci95": [
+    41.45896464646464,
+    77.93264608238803
+  ],
+  "bleu1": 0.6269384810581324,
+  "bleu2": 0.600291830632424,
+  "bleu3": 0.5748499930602964,
+  "bleu4": 0.5446767101964818,
+  "rouge_l": 0.5826199180717406,
+  "cider": 4.299687602555208,
+  "primary_metric": "cider",
+  "efficiency": {
+    "mean_latency_s": 0.19907999999999998,
+    "mean_input_tokens": 543.5,
+    "mean_image_tokens": 500.65,
+    "mean_output_tokens": 10.2,
+    "pct_hit_max_tokens": 0.0
+  }
+}

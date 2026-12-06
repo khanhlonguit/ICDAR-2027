@@ -1,0 +1,49 @@
+infographic_single_val: 594 samples, 0 done, 594 to run -> /workspace/viloop/results/infographic_single_val/loop_sel_damp_s4_l4_k2
+[50/594] last latency 0.30s
+[100/594] last latency 1.33s
+[150/594] last latency 0.48s
+[200/594] last latency 1.69s
+[250/594] last latency 0.60s
+[300/594] last latency 0.84s
+[350/594] last latency 0.26s
+[400/594] last latency 0.27s
+[450/594] last latency 0.62s
+[500/594] last latency 0.24s
+[550/594] last latency 0.51s
+[594/594] last latency 0.18s
+{
+ "n": 594,
+ "anls": 62.413304039060634,
+ "anls_ci95": [
+  58.769037028894125,
+  65.97033111459457
+ ],
+ "acc": 44.27609427609428,
+ "acc_ci95": [
+  40.235690235690235,
+  48.148148148148145
+ ],
+ "by_category": {
+  "image-span": {
+   "n": 151,
+   "anls": 61.77210893803132,
+   "acc": 41.72185430463576
+  },
+  "multi-span": {
+   "n": 153,
+   "anls": 55.37282740677989,
+   "acc": 22.22222222222222
+  },
+  "non-extractive": {
+   "n": 142,
+   "anls": 45.51944143493439,
+   "acc": 36.61971830985915
+  },
+  "question-span": {
+   "n": 148,
+   "anls": 86.5548031929816,
+   "acc": 77.02702702702703
+  }
+ },
+ "primary_metric": "anls"
+}

@@ -1,0 +1,31 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+32 train / 20 val, 80 steps (4/epoch), 752.4M trainable params on cuda
+step 4: val loss 1.7288
+step 8: val loss 1.2345
+{'step': 10, 'epoch': 3, 'loss': 0.43021, 'grad_norm': 52.4322, 'lr': 1.980845160794619e-05, 'sec': 2.39, 'sec_data': 0.001, 'input_tokens': 8867, 'target_tokens': 61, 'peak_gb': 13.35}
+step 12: val loss 1.4329
+step 16: val loss 1.8011
+{'step': 20, 'epoch': 5, 'loss': 0.29027, 'grad_norm': 44.1746, 'lr': 1.8324638455431755e-05, 'sec': 2.155, 'sec_data': 0.0, 'input_tokens': 7971, 'target_tokens': 44, 'peak_gb': 13.35}
+step 20: val loss 2.2492
+step 24: val loss 2.6468
+step 28: val loss 2.6122
+{'step': 30, 'epoch': 8, 'loss': 0.01627, 'grad_norm': 9.7881, 'lr': 1.560696544180641e-05, 'sec': 2.299, 'sec_data': 0.001, 'input_tokens': 7261, 'target_tokens': 50, 'peak_gb': 13.35}
+step 32: val loss 2.6893
+step 36: val loss 2.5483
+{'step': 40, 'epoch': 10, 'loss': 0.01796, 'grad_norm': 19.4463, 'lr': 1.211323368142413e-05, 'sec': 2.225, 'sec_data': 0.0, 'input_tokens': 9692, 'target_tokens': 46, 'peak_gb': 13.35}
+step 40: val loss 2.7972
+step 44: val loss 3.3124
+step 48: val loss 3.4903
+{'step': 50, 'epoch': 13, 'loss': 0.06389, 'grad_norm': 143.8225, 'lr': 8.431973981758055e-06, 'sec': 2.354, 'sec_data': 0.001, 'input_tokens': 8019, 'target_tokens': 69, 'peak_gb': 13.35}
+step 52: val loss 3.4584
+step 56: val loss 3.2973
+{'step': 60, 'epoch': 15, 'loss': 5e-05, 'grad_norm': 0.1255, 'lr': 5.183306859251531e-06, 'sec': 2.414, 'sec_data': 0.0, 'input_tokens': 7225, 'target_tokens': 48, 'peak_gb': 13.35}
+step 60: val loss 3.2193
+step 64: val loss 3.1648
+step 68: val loss 3.1079
+{'step': 70, 'epoch': 18, 'loss': 8e-05, 'grad_norm': 0.0321, 'lr': 2.914481162972191e-06, 'sec': 2.391, 'sec_data': 0.002, 'input_tokens': 7221, 'target_tokens': 56, 'peak_gb': 13.35}
+step 72: val loss 3.0970
+step 76: val loss 3.0812
+{'step': 80, 'epoch': 20, 'loss': 0.00013, 'grad_norm': 0.0123, 'lr': 2.0076881745142912e-06, 'sec': 2.341, 'sec_data': 0.0, 'input_tokens': 8961, 'target_tokens': 183, 'peak_gb': 13.35}
+step 80: val loss 3.0853
+done: 80/80 steps

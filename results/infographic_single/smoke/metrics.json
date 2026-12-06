@@ -1,0 +1,43 @@
+{
+  "n": 20,
+  "anls": 56.01944254143765,
+  "anls_ci95": [
+    36.8784088270755,
+    74.38194726571162
+  ],
+  "acc": 30.0,
+  "acc_ci95": [
+    10.0,
+    50.0
+  ],
+  "by_category": {
+    "image-span": {
+      "n": 6,
+      "anls": 43.48492178680858,
+      "acc": 16.666666666666668
+    },
+    "multi-span": {
+      "n": 5,
+      "anls": 41.26901195866713,
+      "acc": 0.0
+    },
+    "non-extractive": {
+      "n": 4,
+      "anls": 75.0,
+      "acc": 75.0
+    },
+    "question-span": {
+      "n": 5,
+      "anls": 70.62685206291314,
+      "acc": 40.0
+    }
+  },
+  "primary_metric": "anls",
+  "efficiency": {
+    "mean_latency_s": 0.29363,
+    "mean_input_tokens": 1224.7,
+    "mean_image_tokens": 1149.9,
+    "mean_output_tokens": 8.9,
+    "pct_hit_max_tokens": 0.0
+  }
+}

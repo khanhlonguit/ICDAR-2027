@@ -1,0 +1,30 @@
+{
+  "n": 636,
+  "anls": 42.53771727729635,
+  "anls_ci95": [
+    39.38225584034069,
+    45.2944900600169
+  ],
+  "by_category": {
+    "Cross-Image Synthesis": {
+      "n": 131,
+      "anls": 28.672943071760383
+    },
+    "Multi-Image Spans": {
+      "n": 321,
+      "anls": 56.28221126651049
+    },
+    "Non-Span": {
+      "n": 184,
+      "anls": 28.43066755114137
+    }
+  },
+  "primary_metric": "anls",
+  "efficiency": {
+    "mean_latency_s": 0.7576819182389937,
+    "mean_input_tokens": 3376.014150943396,
+    "mean_image_tokens": 3293.7154088050315,
+    "mean_output_tokens": 15.779874213836479,
+    "pct_hit_max_tokens": 2.6729559748427674
+  }
+}

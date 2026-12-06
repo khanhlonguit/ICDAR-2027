@@ -1,0 +1,49 @@
+infographic_single_val: 594 samples, 0 done, 594 to run -> /workspace/viloop/results/infographic_single_val/loop_sel_naive_s10_l4_k2
+[50/594] last latency 0.27s
+[100/594] last latency 1.14s
+[150/594] last latency 0.46s
+[200/594] last latency 1.57s
+[250/594] last latency 0.56s
+[300/594] last latency 0.70s
+[350/594] last latency 0.21s
+[400/594] last latency 0.26s
+[450/594] last latency 0.60s
+[500/594] last latency 0.14s
+[550/594] last latency 0.50s
+[594/594] last latency 0.16s
+{
+ "n": 594,
+ "anls": 63.05160417653085,
+ "anls_ci95": [
+  59.489477131054834,
+  66.4393057816282
+ ],
+ "acc": 45.11784511784512,
+ "acc_ci95": [
+  40.909090909090914,
+  49.32659932659932
+ ],
+ "by_category": {
+  "image-span": {
+   "n": 151,
+   "anls": 62.70266562314166,
+   "acc": 43.04635761589404
+  },
+  "multi-span": {
+   "n": 153,
+   "anls": 54.993789062952416,
+   "acc": 22.875816993464053
+  },
+  "non-extractive": {
+   "n": 142,
+   "anls": 46.89374787966338,
+   "acc": 38.732394366197184
+  },
+  "question-span": {
+   "n": 148,
+   "anls": 87.2404624744663,
+   "acc": 76.35135135135135
+  }
+ },
+ "primary_metric": "anls"
+}

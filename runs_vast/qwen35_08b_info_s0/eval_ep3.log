@@ -1,0 +1,63 @@
+infographic_single_val: 1260 samples, 0 done, 1260 to run -> /workspace/viloop/results/infographic_single_val/qwen35_08b_info_s0_ep3
+[50/1260] last latency 0.64s
+[100/1260] last latency 0.95s
+[150/1260] last latency 0.52s
+[200/1260] last latency 0.50s
+[250/1260] last latency 0.85s
+[300/1260] last latency 0.99s
+[350/1260] last latency 0.48s
+[400/1260] last latency 0.49s
+[450/1260] last latency 0.58s
+[500/1260] last latency 0.98s
+[550/1260] last latency 0.43s
+[600/1260] last latency 0.54s
+[650/1260] last latency 2.33s
+[700/1260] last latency 0.87s
+[750/1260] last latency 2.46s
+[800/1260] last latency 1.05s
+[850/1260] last latency 0.60s
+[900/1260] last latency 2.88s
+[950/1260] last latency 0.73s
+[1000/1260] last latency 1.07s
+[1050/1260] last latency 0.66s
+[1100/1260] last latency 0.61s
+[1150/1260] last latency 0.99s
+[1200/1260] last latency 0.44s
+[1250/1260] last latency 0.47s
+[1260/1260] last latency 0.48s
+{
+ "n": 1260,
+ "anls": 60.54339445237454,
+ "anls_ci95": [
+  58.03825379023636,
+  62.96188115988559
+ ],
+ "acc": 42.142857142857146,
+ "acc_ci95": [
+  39.44444444444444,
+  44.84325396825397
+ ],
+ "by_category": {
+  "image-span": {
+   "n": 332,
+   "anls": 63.996723295747366,
+   "acc": 43.674698795180724
+  },
+  "multi-span": {
+   "n": 314,
+   "anls": 54.00533363458774,
+   "acc": 22.29299363057325
+  },
+  "non-extractive": {
+   "n": 304,
+   "anls": 44.07395958668842,
+   "acc": 35.19736842105263
+  },
+  "question-span": {
+   "n": 310,
+   "anls": 79.61808516190314,
+   "acc": 67.41935483870968
+  }
+ },
+ "primary_metric": "anls"
+}

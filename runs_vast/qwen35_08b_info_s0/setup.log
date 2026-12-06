@@ -1,0 +1,199 @@
++ uv venv --python 3.12 .venv
+Using CPython 3.12.3 interpreter at: /usr/bin/python3.12
+Creating virtual environment at: .venv
+Activate with: source .venv/bin/activate
++ . .venv/bin/activate
+++ '[' -n x ']'
+++ '[' .venv/bin/activate = setup.sh ']'
+++ '[' false = true ']'
+++ deactivate nondestructive
+++ unset -f pydoc
+++ '[' -z '' ']'
+++ '[' -z '' ']'
+++ hash -r
+++ '[' -z '' ']'
+++ unset VIRTUAL_ENV
+++ unset VIRTUAL_ENV_PROMPT
+++ '[' '!' nondestructive = nondestructive ']'
+++ VIRTUAL_ENV=/workspace/viloop/.venv
+++ '[' linux-gnu = cygwin ']'
+++ '[' linux-gnu = msys ']'
+++ export VIRTUAL_ENV
+++ '[' false = true ']'
+++ _OLD_VIRTUAL_PATH=/opt/instance-tools/bin:/usr/local/nvidia/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ PATH=/workspace/viloop/.venv/bin:/opt/instance-tools/bin:/usr/local/nvidia/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ export PATH
+++ '[' x '!=' x ']'
++++ basename /workspace/viloop/.venv
+++ VIRTUAL_ENV_PROMPT=.venv
+++ export VIRTUAL_ENV_PROMPT
+++ '[' -z '' ']'
+++ '[' -z '' ']'
+++ _OLD_VIRTUAL_PS1=
+++ PS1='(.venv) '
+++ export PS1
+++ alias pydoc
+++ true
+++ hash -r
++ uv pip install torch==2.11.0 torchvision --index-url https://download.pytorch.org/whl/cu130
+Resolved 32 packages in 2.31s
+Downloading torchvision (7.2MiB)
+Downloading setuptools (1.2MiB)
+Downloading nvidia-cusolver (191.6MiB)
+Downloading pillow (6.8MiB)
+Downloading numpy (16.0MiB)
+Downloading sympy (6.0MiB)
+Downloading networkx (2.0MiB)
+Downloading cuda-bindings (6.8MiB)
+Downloading nvidia-nccl-cu13 (187.4MiB)
+Downloading triton (179.6MiB)
+Downloading torch (506.5MiB)
+Downloading nvidia-nvjitlink (38.8MiB)
+ Downloaded setuptools
+Downloading nvidia-cublas (403.5MiB)
+Downloading nvidia-curand (56.8MiB)
+Downloading nvidia-cudnn-cu13 (349.1MiB)
+Downloading nvidia-cusparse (139.2MiB)
+Downloading nvidia-cufile (1.2MiB)
+Downloading nvidia-cuda-cupti (10.2MiB)
+Downloading nvidia-cuda-runtime (2.1MiB)
+Downloading nvidia-nvshmem-cu13 (57.6MiB)
+Downloading nvidia-cufft (204.2MiB)
+Downloading nvidia-cusparselt-cu13 (162.0MiB)
+Downloading nvidia-cuda-nvrtc (86.0MiB)
+ Downloaded networkx
+ Downloaded nvidia-cufile
+ Downloaded torchvision
+ Downloaded sympy
+ Downloaded nvidia-cuda-runtime
+ Downloaded pillow
+ Downloaded cuda-bindings
+ Downloaded numpy
+ Downloaded nvidia-cuda-cupti
+ Downloaded nvidia-nvjitlink
+ Downloaded triton
+ Downloaded nvidia-nccl-cu13
+ Downloaded nvidia-curand
+ Downloaded nvidia-cusolver
+ Downloaded nvidia-nvshmem-cu13
+ Downloaded torch
+ Downloaded nvidia-cusparse
+ Downloaded nvidia-cublas
+ Downloaded nvidia-cudnn-cu13
+ Downloaded nvidia-cufft
+ Downloaded nvidia-cuda-nvrtc
+ Downloaded nvidia-cusparselt-cu13
+Prepared 32 packages in 37.06s
+Installed 32 packages in 2.04s
+ + cuda-bindings==13.4.4
+ + cuda-pathfinder==1.8.4
+ + cuda-toolkit==13.0.2
+ + filelock==4.2.4
+ + fsspec==2026.9.0
+ + jinja2==3.1.6
+ + markupsafe==3.0.3
+ + mpmath==1.3.0
+ + networkx==3.7
+ + numpy==2.5.4
+ + nvidia-cublas==13.1.0.3
+ + nvidia-cuda-cupti==13.0.85
+ + nvidia-cuda-nvrtc==13.0.88
+ + nvidia-cuda-runtime==13.0.96
+ + nvidia-cudnn-cu13==9.19.0.56
+ + nvidia-cufft==12.0.0.61
+ + nvidia-cufile==1.15.1.6
+ + nvidia-curand==10.4.0.35
+ + nvidia-cusolver==12.0.4.66
+ + nvidia-cusparse==12.6.3.3
+ + nvidia-cusparselt-cu13==0.8.0
+ + nvidia-nccl-cu13==2.28.9
+ + nvidia-nvjitlink==13.0.88
+ + nvidia-nvshmem-cu13==3.4.5
+ + nvidia-nvtx==13.0.85
+ + pillow==13.0.0
+ + setuptools==78.1.0
+ + sympy==1.14.0
+ + torch==2.11.0+cu130
+ + torchvision==0.26.0+cu130
+ + triton==3.6.0
+ + typing-extensions==4.16.0
++ uv pip install transformers==5.22.1 accelerate pillow numpy pyarrow Levenshtein pycocoevalcap pytest setuptools wheel packaging ninja 'huggingface_hub[hf_xet]'
+Resolved 70 packages in 1.56s
+Downloading rapidfuzz (3.0MiB)
+Downloading pyarrow (52.5MiB)
+Downloading tokenizers (3.2MiB)
+Downloading pydantic-core (2.2MiB)
+Downloading hf-xet (4.1MiB)
+Downloading pygments (1.2MiB)
+Downloading transformers (12.4MiB)
+Downloading pycocoevalcap (99.5MiB)
+ Downloaded pygments
+ Downloaded pydantic-core
+ Downloaded rapidfuzz
+ Downloaded tokenizers
+ Downloaded hf-xet
+ Downloaded transformers
+ Downloaded pyarrow
+ Downloaded pycocoevalcap
+Prepared 39 packages in 4.84s
+Installed 39 packages in 847ms
+ + accelerate==1.16.0
+ + annotated-doc==0.0.7
+ + annotated-types==0.8.0
+ + anyio==4.16.0
+ + click==8.5.1
+ + h11==0.16.0
+ + hf-xet==1.8.0
+ + httpcore2==2.17.0
+ + httpx2==2.17.0
+ + huggingface-hub==2.5.0
+ + idna==3.20
+ + iniconfig==2.3.1
+ + levenshtein==0.27.5
+ + markdown-it-py==4.3.0
+ + mdurl==0.1.2
+ + ninja==1.13.2
+ + packaging==26.4
+ + pluggy==1.7.0
+ + psutil==7.2.2
+ + pyarrow==26.0.1
+ + pycocoevalcap==1.2
+ + pycocotools==2.0.11
+ + pydantic==2.14.4
+ + pydantic-core==2.50.5
+ + pygments==2.21.0
+ + pytest==9.2.0
+ + pyyaml==6.0.4
+ + rapidfuzz==3.14.6
+ + regex==2026.11.30
+ + rich==15.0.0
+ + safetensors==0.8.0
+ + shellingham==1.5.4
+ + tokenizers==0.23.3
+ + tqdm==4.70.1
+ + transformers==5.22.1
+ + truststore==0.10.5
+ + typer==0.29.3
+ + typing-inspection==0.4.5
+ + wheel==0.48.0
++ python -c 'import torch;print(torch.__version__,torch.version.cuda,torch.cuda.is_available())'
+2.11.0+cu130 13.0 True
++ uv pip install flash-linear-attention
+Resolved 34 packages in 1.48s
+Downloading fla-core (1.0MiB)
+ Downloaded fla-core
+Prepared 3 packages in 370ms
+Installed 3 packages in 125ms
+ + einops==0.8.2
+ + fla-core==0.6.0
+ + flash-linear-attention==0.6.0
++ uv pip install causal-conv1d --no-build-isolation
+Resolved 32 packages in 983ms
+   Building causal-conv1d==1.7.0
+      Built causal-conv1d==1.7.0
+Prepared 1 package in 13m 13s
+Installed 1 package in 53ms
+ + causal-conv1d==1.7.0
++ echo SETUP_OK
+SETUP_OK
+EXIT 0

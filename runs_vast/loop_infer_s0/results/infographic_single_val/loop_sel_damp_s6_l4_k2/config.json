@@ -1,0 +1,29 @@
+{
+  "bench": "infographic_single_val",
+  "model_id": "checkpoints/qwen35_08b_info_s0/epoch3",
+  "run_name": "loop_sel_damp_s6_l4_k2",
+  "min_pixels": 262144,
+  "max_pixels": 1310720,
+  "dtype": "auto",
+  "attn": "sdpa",
+  "limit": null,
+  "loop_k": 2,
+  "loop_start": 6,
+  "loop_len": 4,
+  "loop_mode": "damped",
+  "loop_cache": "exact",
+  "force_loop": false,
+  "subset": "select",
+  "results_dir": "/workspace/viloop/results",
+  "system": "Answer the following question based solely on the image content concisely with a single term.",
+  "template": "Question: {q}\nAnswer:",
+  "max_new_tokens": 100,
+  "env": {
+    "python": "3.12.3",
+    "torch": "2.11.0+cu130",
+    "transformers": "5.22.1",
+    "cuda": "13.0",
+    "gpu": "NVIDIA GeForce RTX 4090"
+  },
+  "peak_gpu_mem_gb_last_session": 1.783
+}

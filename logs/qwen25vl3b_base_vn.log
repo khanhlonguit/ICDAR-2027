@@ -1,0 +1,114 @@
+Using the latest cached version of the dataset since anvo25/vmmu couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /home/gen-ai-lab/.cache/huggingface/datasets/anvo25___vmmu/default/0.0.0/9e2fce91c08df89871ec0ca66463d613a4bf122e (last modified on Fri Nov  6 16:36:38 2026).
+2548 samples, 0 already done, 2548 to run -> /home/gen-ai-lab/viloop/results/vmmu/qwen25vl3b_base_vn
+[25/2548] last latency 1.75s
+[50/2548] last latency 0.48s
+[75/2548] last latency 0.32s
+[100/2548] last latency 1.60s
+[125/2548] last latency 1.31s
+[150/2548] last latency 0.36s
+[175/2548] last latency 1.27s
+[200/2548] last latency 0.32s
+[225/2548] last latency 1.47s
+[250/2548] last latency 0.75s
+[275/2548] last latency 0.32s
+[300/2548] last latency 0.26s
+[325/2548] last latency 0.24s
+[350/2548] last latency 2.56s
+[375/2548] last latency 3.95s
+[400/2548] last latency 3.46s
+[425/2548] last latency 4.64s
+[450/2548] last latency 0.41s
+[475/2548] last latency 0.32s
+[500/2548] last latency 0.32s
+[525/2548] last latency 0.34s
+[550/2548] last latency 2.65s
+[575/2548] last latency 0.26s
+[600/2548] last latency 0.30s
+[625/2548] last latency 5.61s
+[650/2548] last latency 5.02s
+[675/2548] last latency 10.33s
+[700/2548] last latency 0.26s
+[725/2548] last latency 0.16s
+[750/2548] last latency 0.26s
+[775/2548] last latency 0.24s
+[800/2548] last latency 0.25s
+[825/2548] last latency 0.26s
+[850/2548] last latency 0.26s
+[875/2548] last latency 0.24s
+[900/2548] last latency 0.30s
+[925/2548] last latency 0.25s
+[950/2548] last latency 0.25s
+[975/2548] last latency 0.24s
+[1000/2548] last latency 0.30s
+[1025/2548] last latency 0.29s
+[1050/2548] last latency 0.26s
+[1075/2548] last latency 1.84s
+[1100/2548] last latency 0.33s
+[1125/2548] last latency 0.25s
+[1150/2548] last latency 0.24s
+[1175/2548] last latency 0.24s
+[1200/2548] last latency 0.24s
+[1225/2548] last latency 0.30s
+[1250/2548] last latency 0.39s
+[1275/2548] last latency 2.43s
+[1300/2548] last latency 0.30s
+[1325/2548] last latency 0.26s
+[1350/2548] last latency 0.26s
+[1375/2548] last latency 0.26s
+[1400/2548] last latency 0.30s
+[1425/2548] last latency 5.18s
+[1450/2548] last latency 0.26s
+[1475/2548] last latency 2.25s
+[1500/2548] last latency 0.25s
+[1525/2548] last latency 0.26s
+[1550/2548] last latency 0.25s
+[1575/2548] last latency 0.26s
+[1600/2548] last latency 0.26s
+[1625/2548] last latency 0.26s
+[1650/2548] last latency 0.26s
+[1675/2548] last latency 0.26s
+[1700/2548] last latency 0.26s
+[1725/2548] last latency 0.26s
+[1750/2548] last latency 0.26s
+[1775/2548] last latency 0.26s
+[1800/2548] last latency 0.26s
+[1825/2548] last latency 0.26s
+[1850/2548] last latency 0.24s
+[1875/2548] last latency 2.22s
+[1900/2548] last latency 4.84s
+[1925/2548] last latency 0.28s
+[1950/2548] last latency 2.44s
+[1975/2548] last latency 4.79s
+[2000/2548] last latency 3.12s
+[2025/2548] last latency 6.66s
+[2050/2548] last latency 0.18s
+[2075/2548] last latency 0.25s
+[2100/2548] last latency 3.47s
+[2125/2548] last latency 3.27s
+[2150/2548] last latency 5.53s
+[2175/2548] last latency 0.26s
+[2200/2548] last latency 0.26s
+[2225/2548] last latency 0.32s
+[2250/2548] last latency 4.77s
+[2275/2548] last latency 4.26s
+[2300/2548] last latency 0.22s
+[2325/2548] last latency 0.35s
+[2350/2548] last latency 10.03s
+[2375/2548] last latency 3.75s
+[2400/2548] last latency 0.24s
+[2425/2548] last latency 0.14s
+[2450/2548] last latency 2.20s
+[2475/2548] last latency 0.10s
+[2500/2548] last latency 0.26s
+[2525/2548] last latency 2.00s
+[2548/2548] last latency 0.26s
+
+Overall 30.49  Mean 29.48  extraction 81.8%  (n=2548)
+  Biology       22.29  [17.9, 26.8]  n=341
+  Chemistry     21.85  [17.4, 26.7]  n=302
+  DrivingTest   49.05  [43.9, 54.2]  n=367
+  Geography     39.92  [35.6, 44.2]  n=481
+  IQTest        23.33  [18.0, 28.9]  n=240
+  Math          28.29  [24.0, 32.3]  n=456
+  Physics       21.61  [17.6, 26.1]  n=361
